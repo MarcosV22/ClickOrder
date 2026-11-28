@@ -380,6 +380,9 @@ O **Modo Demonstração** foi institucionalizado como recurso transversal de obs
 > O manuscrito do artigo acadêmico **NÃO É MODIFICADO NESTA TAREFA**.  
 > Esta seção registra exclusivamente o inventário das seções futuras do artigo que deverão ser atualizadas em momento oportuno para refletir a redefinição da plataforma e os novos módulos curriculares.
 
+> [!NOTE]
+> **Material suplementar da versão do artigo revisada em 28/11/2026:** a verificação técnica citada na Seção 3.4 do manuscrito (commit `e829bf2`, 745 testes em 60 arquivos, recorte de 573 testes em 44 arquivos, comparação por hash com a versão publicada e vetores dos casos da Tabela 3) está registrada em [`reproducibility-report-e829bf2.md`](./reproducibility-report-e829bf2.md).
+
 ### 12.1. Inventário de Seções do Artigo a Serem Atualizadas
 
 1. **Título do Artigo:**
